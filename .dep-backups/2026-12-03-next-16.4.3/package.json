@@ -1,0 +1,46 @@
+{
+  "name": "interface-museum",
+  "version": "0.1.0",
+  "private": true,
+  "description": "INTERFACE MUSEUM — an immersive 3D museum of experimental digital experiences and 3D creations.",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "next dev --port 3030",
+    "build": "next build",
+    "start": "next start --port 3030",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck && npm run lint && npm run check:motion",
+    "check:motion": "node scripts/motion-tokens-check.mjs",
+    "shoot": "node scripts/shoot.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/cormorant": "5.2.8",
+    "@fontsource-variable/jost": "5.2.8",
+    "@fontsource/jost": "5.3.0",
+    "@gsap/react": "2.1.2",
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
+    "@react-three/postprocessing": "3.2.2",
+    "gsap": "3.15.1",
+    "motion": "14.14.0",
+    "next": "16.4.3",
+    "postprocessing": "6.39.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.187.0",
+    "zustand": "5.0.16"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "@types/node": "^24",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.2.0",
+    "@types/three": "0.187.0",
+    "eslint": "^9.39.0",
+    "eslint-config-next": "16.4.3",
+    "typescript": "^5.9.0"
+  }
+}
